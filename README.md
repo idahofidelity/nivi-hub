@@ -1,6 +1,5 @@
 # NIVI Hub
 
-**Sean Evans** · Post Falls, ID  
 Self-hosted multi-agent AI infrastructure.
 
 NIVI Hub is the control plane for my other projects: civic-data collectors, trackers, and small-business tools. Agents are reachable from a Telegram bot and a Discord channel. The live stack stays private (hostnames, tokens, SSH, session state). This repo is the public architecture and operations write-up.
@@ -42,4 +41,4 @@ That is the same muscle an AI Solutions role needs: evaluate output for hallucin
 - [CDL incident tracker](https://github.com/idahofidelity/american-cdl-incident-tracker) — human-reviewed publish workflow
 - [Failure Watch](https://github.com/idahofidelity/failure-watch) — industrial-incident tracker
 
-Hiring managers: I can walk the live stack on a call. Email **therealduffmansean@gmail.com**.
+Live hostnames, tokens, and SSH stay in the private stack. Architecture and operating rules are what this repo is for.
